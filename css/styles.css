@@ -1,0 +1,154 @@
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    font-family: 'Times New Roman', Times, serif;
+    text-decoration: none;
+}
+
+/* Container QS */
+#container-bg-qs {
+    width: 100%;
+    height: 350px; /* Alto fijo para que siempre se vea la imagen */
+    background-image: url("../img/bg/Banner-Nosotros-2025.png");
+    background-size: cover; /* La imagen cubre todo el contenedor */
+    background-position: center; /* Centra la imagen */
+    display: flex;
+    flex-direction: column;
+    padding: 1em;
+    overflow: hidden; /* Evita desbordamientos visuales */
+}
+
+#container-qs {
+    margin-top: 1em;
+    flex: 1; /* Asegura que el contenido se adapte al espacio disponible */
+}
+
+/* Card styles */
+.image-container {
+    position: relative;
+    width: 100%;
+    height: 220px;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+}
+
+.image-container .text-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.card {
+    margin-bottom: 20px; /* Espaciado entre tarjetas */
+    overflow: hidden; /* Previene desbordamientos */
+}
+
+.card-body {
+    max-height: 300px; /* Limita el alto máximo del contenido */
+    overflow-y: auto; /* Agrega scroll si el contenido es muy largo */
+}
+
+.card-text {
+    text-align: justify;
+}
+
+h1 {
+    color: #116d11;
+    font-weight: 600;
+}
+
+h4 {
+    padding: 20px 0 10px 0;
+    color: #116d11;
+    font-weight: 600;
+}
+
+h5 {
+    font-size: 1.8em;
+}
+
+#h5-t {
+    margin-top: 20px;
+    font-weight: 500;
+}
+
+#row-text {
+    margin: 20px 0 20px 0;
+    text-align: justify;
+}
+
+#fHeader {
+    color: #116d11;
+}
+
+#der-res {
+    margin-top: 2em;
+}
+
+.locationText {
+    font-size: 15px;
+}
+
+/* Responsivo para pantallas pequeñas */
+@media (max-width: 768px) {
+    #toggle-button {
+        display: none;
+    }
+    #container-bg-qs {
+        background: none;
+        height: 100%; /* Reduce el alto en dispositivos móviles */
+    }
+    .card {
+        margin-top: 10px;
+    }
+}
+
+/*a styles*/
+a {
+    color: #212529BF;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #0d570d;
+}
+
+a:visited {
+    color: #212529BF;
+    
+}
+
+a:active {
+    color: #116d11;
+}
+
+/* footer styles*/
+footer a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+    color: #0d570d;
+}
+
+footer a:visited {
+    color: #ffffff;
+}
+
+footer a:active {
+    color: #116d11;
+}
